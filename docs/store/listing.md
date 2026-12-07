@@ -11,7 +11,7 @@
 - アプリ名（30文字以内）: 水抜き:音波クリーナー
 - サブタイトル（30文字以内）: スピーカーの水抜きとホコリ飛ばしを補助
 - プロモーションテキスト: 水に濡れたあとのスピーカーに。周波数と時間を選んで、ワンタップで水抜きを補助します。
-- キーワード（100文字以内・カンマ区切り）: 水抜き,スピーカー,音,周波数,低周波,ホコリ,クリーナー,防水,iPhone,振動,サウンド
+- キーワード（100文字以内・カンマ区切り）: 水抜き,スピーカー,音,周波数,低周波,ホコリ,クリーナー,振動,サウンド,音波,掃除
 - 説明文:
   水に濡れたスピーカーの水抜きと、スピーカー口のホコリ飛ばしを補助するシンプルなツールです。
 
@@ -39,7 +39,7 @@
 - Name: Water Eject: Sonic Cleaner
 - Subtitle: Speaker water & dust helper
 - Promotional text: Help clear water from a wet speaker. Pick a frequency and time, then tap once.
-- Keywords: water eject,speaker,sound,frequency,low frequency,dust,cleaner,waterproof,vibration,tone
+- Keywords: water eject,speaker,sound,frequency,low frequency,dust,cleaner,vibration,tone,sonic
 - Description:
   A simple tool that helps clear water and dust from your phone's speaker.
 
