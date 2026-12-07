@@ -14,14 +14,20 @@
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.yuchin0809.suinukisonic",
-      "buildNumber": "1",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "CFBundleAllowMixedLocalizations": true
       }
     },
     "plugins": [
-      ["expo-audio", { "microphonePermission": false }],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
       "expo-localization",
       "expo-font",
       "expo-asset",
